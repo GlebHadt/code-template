@@ -60,7 +60,7 @@
 
 ```
 
-![7](screenshots/task8.png)
+![8](screenshots/task8.png)
 
 ### Задание 9.
 
@@ -68,7 +68,7 @@
 
 ```
 
-![7](screenshots/task9.png)
+![9](screenshots/task9.png)
 
 ### Задание 10.
 
@@ -76,4 +76,4 @@
 
 ```
 
-![7](screenshots/task10.png)
+![10](screenshots/task10.png)
